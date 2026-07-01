@@ -1,0 +1,242 @@
+canonical_identifier: bkk:krp/KR6m0036/T/v1
+canonical_location: https://kanripo.org/bkk/KR6m0036/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鳩摩羅什法師大義
+  identifiers:
+    krp: KR6m0036
+    cbeta: T45n1856
+    cbeta_old_id: T45n1856
+    authorityid: CA0000567
+    json_key: T1856
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1856.xml
+    old_id: T45n1856
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6m0036_000-T.yaml, hash: 'sha256:fa38cb2ef3a5d2091bbd2c1f5fd15aa4716854804de88df00f6bf308e174c4d7'}
+  - {seq: 1, filename: KR6m0036_001-T.yaml, hash: 'sha256:b9d06366de5a7257a415264e30acd5f98534c8afb6c69bf55b19b9b23d7cfcc2'}
+  - {seq: 2, filename: KR6m0036_002-T.yaml, hash: 'sha256:fb3605d7480ac152ad4e21d20731f29d78ddb978677af42b94c23444870766a2'}
+  - {seq: 3, filename: KR6m0036_003-T.yaml, hash: 'sha256:5dcc965b1e456cc334a6e7b7f6f3a1a197473b70edacf4d4234f912e7bd1ba11'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6m0036_000-T.markers.yaml, hash: 'sha256:d95288a5ef7babf8185644eeaf220c216e4384a48ff93329adca28ad7dc558e2'}
+  - {seq: 1, role: markers, filename: assets/KR6m0036_001-T.markers.yaml, hash: 'sha256:26d01c56d552c8e5bfb62aee885fd79af0795726f38afd9ba53389574a10901d'}
+  - {seq: 2, role: markers, filename: assets/KR6m0036_002-T.markers.yaml, hash: 'sha256:b6ae93795be8c4dacf231cb495493a8619abfb736b1c74a69610f9ae163179be'}
+  - {seq: 3, role: markers, filename: assets/KR6m0036_003-T.markers.yaml, hash: 'sha256:40212d49c8c75302b16fabbc4789a1642f64af908b8e9481d0085848069a6bdb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10384
+  label: 鳩摩羅什法師大義卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-1
+    span:
+    - body
+    - 216
+    - 216
+  label: 問答真法身
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-2
+    span:
+    - body
+    - 992
+    - 992
+  label: 重問法身并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-3
+    span:
+    - body
+    - 4361
+    - 4361
+  label: 問真法身像類并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-4
+    span:
+    - body
+    - 5479
+    - 5479
+  label: 問真法身壽量并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-5
+    span:
+    - body
+    - 6605
+    - 6605
+  label: 問修三十二相并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0036_T_001-mulu-6
+    span:
+    - body
+    - 9465
+    - 9465
+  label: 問受決法并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9539
+  label: 鳩摩羅什法師大義卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-1
+    span:
+    - body
+    - 109
+    - 109
+  label: 問法身感應并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-2
+    span:
+    - body
+    - 1301
+    - 1301
+  label: 問法身佛盡本習并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-3
+    span:
+    - body
+    - 2486
+    - 2486
+  label: 問答造色法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-4
+    span:
+    - body
+    - 4860
+    - 4860
+  label: 問羅漢受決并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-5
+    span:
+    - body
+    - 6572
+    - 6572
+  label: 問念佛三昧并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-6
+    span:
+    - body
+    - 7652
+    - 7652
+  label: 問四相并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0036_T_002-mulu-7
+    span:
+    - body
+    - 8658
+    - 8658
+  label: 問如法性真際并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9890
+  label: 鳩摩羅什法師大義卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-mulu-1
+    span:
+    - body
+    - 93
+    - 93
+  label: 問實法有并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-mulu-2
+    span:
+    - body
+    - 1223
+    - 1223
+  label: 問分破空并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-mulu-3
+    span:
+    - body
+    - 2868
+    - 2868
+  label: 問後識追憶前識并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-mulu-4
+    span:
+    - body
+    - 3585
+    - 3585
+  label: 問遍學并答
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0036_T_003-mulu-5
+    span:
+    - body
+    - 8689
+    - 8689
+  label: 問住壽義并答
+  type: mulu
+  level: 1
+hash: sha256:da0e3a502d2375a6f543fe8365a056bf6d7e3f79fe04b1779661bf176b5b8302

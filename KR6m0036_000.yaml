@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6m0036/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鳩摩羅什法師大義
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1856.xml
+    old_id: T45n1856
+hash: sha256:fa38cb2ef3a5d2091bbd2c1f5fd15aa4716854804de88df00f6bf308e174c4d7
